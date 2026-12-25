@@ -15,7 +15,7 @@ I am looking for an entry-level job in security, networks or software.
 | Project | What it is | My part |
 |---|---|---|
 | [Clinic Flow](https://github.com/desoky221/clinic-flow) | Clinic management for many clinics, in daily use | Accounts, two-step login, data separation, money rules, tests |
-| [Haris EDR](https://github.com/desoky221/haris-edr) | Finds a blocked program, saves the proof, stops it (team project) | Server, website, agent |
+| [Haris EDR](https://github.com/desoky221/haris-edr) | Finds a blocked program, saves the proof, stops it | Server, website, agent |
 | [Agent Flow](https://github.com/desoky221/agent-flow) | Real-estate CRM, web and phone app | Security fixes, property portal connection, backups |
 | [Kinetic AI](https://github.com/desoky221/kinetic-ai) · [live](https://kineticai.run) | Running coach, web and mobile | Security review, access tests, privacy |
 | [HRflow](https://github.com/desoky221/hrflow) | HR, commissions and finance, in development | Most of the code, security |
